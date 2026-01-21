@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+
+    <!-- Fondo gris carbón -->
+    <solid android:color="#111118"/>
+
+    <!-- Borde azul eléctrico -->
+    <stroke
+        android:width="3dp"
+        android:color="#00C8FF"/>
+
+    <!-- Esquinas redondeadas -->
+    <corners android:radius="14dp"/>
+
+    <!-- Espaciado interno -->
+    <padding
+        android:left="20dp"
+        android:top="20dp"
+        android:right="20dp"
+        android:bottom="20dp"/>
+</shape>

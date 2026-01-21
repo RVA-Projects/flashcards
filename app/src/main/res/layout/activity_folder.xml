@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+
+    android:background="#000000"
+    android:fontFamily="monospace">
+
+    <TextView
+        android:id="@+id/txtFolderTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:textColor="@color/colorTextLight"
+        android:paddingBottom="16dp" />
+
+    <TextView
+        android:id="@+id/folder1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Elige el archivo" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerFiles"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="@color/backgroundDark" />
+
+</LinearLayout>

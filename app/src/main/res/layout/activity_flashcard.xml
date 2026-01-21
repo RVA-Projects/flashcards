@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#000000"
+    android:fontFamily="monospace">
+
+    <!-- Contador arriba -->
+    <TextView
+        android:id="@+id/txtCounter"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="16sp"
+        android:textColor="#00C8FF"
+        android:paddingBottom="4dp" />
+
+    <!-- Modo (izquierda) + lupa (derecha) en la misma línea -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:paddingBottom="8dp">
+
+        <TextView
+            android:id="@+id/txtModeIndicator"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text=""
+            android:textColor="#FFD447"
+            android:textSize="14sp"
+            android:fontFamily="monospace" />
+
+        <Button
+            android:id="@+id/btnSearch"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🔍"
+            android:textSize="20sp"
+            android:textColor="#FFD447"
+            android:background="@android:color/transparent"
+            android:fontFamily="monospace" />
+    </LinearLayout>
+
+    <!-- A partir de aquí sigue tu FrameLayout de la tarjeta, botones, etc. -->
+
+
+
+
+    <FrameLayout
+        android:id="@+id/cardContainer"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="@drawable/bg_flashcard">
+
+        <TextView
+            android:id="@+id/txtSideIndicator"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="❓"
+            android:textColor="#FFFFFF"
+            android:textSize="22sp"
+            android:gravity="center"
+            android:padding="8dp"
+            android:fontFamily="monospace" />
+
+        <TextView
+            android:id="@+id/txtCard"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:textSize="22sp"
+            android:textColor="#E6E6F0"
+            android:fontFamily="monospace"
+            android:gravity="center"
+            android:shadowColor="#00C8FF"
+            android:shadowDx="0"
+            android:shadowDy="0"
+            android:shadowRadius="12" />
+    </FrameLayout>
+
+    <!-- Botones de navegación -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:paddingTop="12dp">
+
+        <Button
+            android:id="@+id/btnPrev"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="◀️"
+            android:textSize="24sp"
+            android:textColor="#00C8FF"
+            android:background="@android:color/transparent"
+            android:fontFamily="monospace" />
+
+        <Button
+            android:id="@+id/btnFav"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="⚠️"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:textColor="#FFD447"
+            android:background="@android:color/transparent"
+            android:fontFamily="monospace" />
+
+        <Button
+            android:id="@+id/btnNext"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="▶️"
+            android:textSize="24sp"
+            android:textColor="#00C8FF"
+            android:background="@android:color/transparent"
+            android:fontFamily="monospace" />
+
+    </LinearLayout>
+
+    <!-- Botones de modos -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:paddingTop="8dp">
+
+        <Button
+            android:id="@+id/btnModeFavs"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="16dp"
+            android:text="📝 Repaso"
+            android:textColor="#FFD447"
+            android:background="@android:color/transparent"
+            android:fontFamily="monospace" />
+
+        <Button
+            android:id="@+id/btnModeRandom"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🎲 Aleatorio"
+            android:textColor="#FFD447"
+            android:background="@android:color/transparent"
+            android:fontFamily="monospace" />
+
+    </LinearLayout>
+
+</LinearLayout>

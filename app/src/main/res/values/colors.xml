@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Azul oscuro principal -->
+    <color name="colorPrimary">#0A1A2F</color>
+
+    <!-- Azul más claro para acentos -->
+    <color name="colorPrimaryLight">#123456</color>
+
+    <!-- Azul intenso para botones -->
+    <color name="colorAccent">#1E88E5</color>
+
+    <!-- Blanco suave para texto -->
+    <color name="colorTextLight">#E6E6F0</color>
+
+    <!-- Fondo translúcido para tarjetas -->
+    <color name="cardBackground">#AA1A2B3C</color>
+    <!-- AA = 66% de transparencia -->
+
+    <!-- Fondo general de la app -->
+    <color name="backgroundDark">#111118</color>
+
+</resources>

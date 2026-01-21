@@ -1,0 +1,21 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Theme.FCS" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+
+        <!-- Fondo global oscuro también en modo noche -->
+        <item name="android:windowBackground">@color/backgroundDark</item>
+        <item name="colorSurface">@color/backgroundDark</item>
+        <item name="android:colorBackground">@color/backgroundDark</item>
+
+        <!-- Texto blanco -->
+        <item name="android:textColor">@color/colorTextLight</item>
+
+        <!-- Colores principales -->
+        <item name="colorPrimary">#00C8FF</item>
+        <item name="colorOnPrimary">#E6E6F0</item>
+        <item name="colorSecondary">#00C8FF</item>
+        <item name="colorOnSecondary">#E6E6F0</item>
+
+    </style>
+
+</resources>
